@@ -1,0 +1,62 @@
+$font-color-primary: #c85c26;
+$font-color-secondary: #282929;
+$font-size-all: 15px;
+$header-footer-bg: #191c2c;
+$color-white: #fff;
+
+body {
+    color: $font-color-secondary;
+    font-size: $font-size-all;
+}
+
+li {
+    list-style: none;
+}
+
+h2 {
+    color: $font-color-primary;
+}
+
+.header {
+    .navbar-brand {
+        color: $color-white;
+    }
+    nav{
+        background-color: $header-footer-bg;
+        color: $color-white;
+    }
+    li a {
+        color: $color-white;
+    }
+    a:hover , .nav-link.active{
+        color: $font-color-primary;
+    }
+}
+
+.leftMenu {
+    width: 200px;
+    position: fixed;
+    left: 0px;
+    top: 56px;
+    border-radius: 0px 0px 0px 0px;
+    background: $header-footer-bg;
+    height: 100%;
+
+    .list-group , li{
+        background: $header-footer-bg;
+        color: $color-white;
+        border: none;
+        border-radius: 0px 0px 0px 0px;
+    }
+
+    a {
+        color: $color-white;
+    }
+}
+
+.wrapper {
+    width: 80%;
+    margin-left: 220px;
+    margin-right: auto
+}
+
